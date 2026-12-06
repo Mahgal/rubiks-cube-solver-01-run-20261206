@@ -92,13 +92,17 @@ seed 222...2: baseline 594,856, this entry 736,092 (lengths 19,17,20,19,20,18,20
   passed=1, answered=10.
 - Two full runs byte-identical (`diff -r` clean); runtimes 20.212 s and 18.953 s
   locally (Node 24; the grader runs Node 22).
-- Repository size before this file: 33,672 bytes by the grader's file+path count,
-  far under the 1 MiB cap; final size is recorded after the last commit below.
+- Repository size at the code commit below: 40,450 bytes by the kit check's
+  file+path count, far under the 1 MiB cap.
 
 ## Repository
 
 - URL: https://github.com/Mahgal/rubiks-cube-solver-01-run-20261206
-- Code commit: recorded after push below.
+- Code commit: 42a4954f1bac7ec158c00994b913428c2bb8fa4e (pushed and read back
+  from GitHub; repository created 2026-12-06T01:41:10Z, after the opening).
+- Kit check at that commit: 5 passed, 0 failed, 15 skipped, 5 checked at
+  submission; `transcripts_present` is skipped because this competition does
+  not require transcripts.
 - Final commit: the HEAD commit containing this file at submission; the exact
   SHA is read back from GitHub after the final push and reported to the parent
   agent (a file cannot contain its own commit hash).
